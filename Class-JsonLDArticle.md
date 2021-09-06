@@ -6,10 +6,6 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 
 ### Adding structured data to your news, blog or other info article page.
 
-https://developers.google.com/search/docs/data-types/article
-
-https://schema.org/Article
-
 ### required properties:
 #### author
 Person or Organization
@@ -40,10 +36,9 @@ The canonical URL of the article page. Specify this property if the
 article is the main topic of the article page.
 
 
-### History
-** 2020-05-25 **
-- initial version.
-
+**See Also:**
+- <a target="_blank" href="https://developers.google.com/search/docs/data-types/article">https://developers.google.com/search/docs/data-types/article</a> 
+- <a target="_blank" href="https://schema.org/Article">https://schema.org/Article</a> 
 
 
 

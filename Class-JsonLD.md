@@ -6,17 +6,13 @@ Full name:     **\SKien\JsonLD\JsonLD**
 ### Base class of the package, which provides all basic functions
 for generating the valid JsonLD objects of different types.
 
-https://search.google.com/structured-data/testing-tool
-
-https://developers.google.com/search/docs/guides/sd-policies
-
-https://www.w3.org/TR/json-ld11/
 
 
-### History
-** 2020-05-25 **
-- initial version.
 
+**See Also:**
+- <a target="_blank" href="https://search.google.com/structured-data/testing-tool">https://search.google.com/structured-data/testing-tool</a> 
+- <a target="_blank" href="https://developers.google.com/search/docs/guides/sd-policies">https://developers.google.com/search/docs/guides/sd-policies</a> 
+- <a target="_blank" href="https://www.w3.org/TR/json-ld11/">https://www.w3.org/TR/json-ld11/</a> 
 
 
 

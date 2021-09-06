@@ -8,12 +8,6 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 business hours, different departments within a business, reviews for
 your business, and more.
 
-{@link}
-
-{@link}
-
-{@link}
-
 ### required properties:
  - @id               ({@link})
  - PostalAddress     ({@link})
@@ -53,10 +47,10 @@ A review of the local company. Please refer to the guidelines for review
 snippets and the list of required and recommended properties for reviews.
 
 
-### History
-** 2020-05-25 **
-- initial version.
-
+**See Also:**
+- <a target="_blank" href="https://developers.google.com/search/docs/data-types/local-business">https://developers.google.com/search/docs/data-types/local-business</a> 
+- <a target="_blank" href="https://schema.org/Organization">https://schema.org/Organization</a> 
+- <a target="_blank" href="https://schema.org/LocalBusiness">https://schema.org/LocalBusiness</a> 
 
 
 

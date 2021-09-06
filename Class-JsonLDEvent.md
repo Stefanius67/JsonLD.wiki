@@ -6,10 +6,6 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 
 ### Adding structured data to any of your event pages.
 
-https://developers.google.com/search/docs/data-types/event
-
-https://schema.org/Event
-
 ### Avoid marking non-events as events:
  - Don’t promote non-event products or services such as
      "Trip package: San Diego/LA, 7 nights" as events.
@@ -42,10 +38,9 @@ https://schema.org/Event
  - performer
 
 
-### History
-** 2020-05-28 **
-- initial version.
-
+**See Also:**
+- <a target="_blank" href="https://developers.google.com/search/docs/data-types/event">https://developers.google.com/search/docs/data-types/event</a> 
+- <a target="_blank" href="https://schema.org/Event">https://schema.org/Event</a> 
 
 
 

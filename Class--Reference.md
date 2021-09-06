@@ -1,17 +1,6 @@
 # JsonLD Generator
 
 
-### Namespace: \
-
-#### Classes
-
-| Class | Description |
-|---    |---          |
-| [DocJsonLDLocalBusinessType](./Class-DocJsonLDLocalBusinessType) | ### No soure file - only for documentation|
-
-
-
-
 ### Namespace: \SKien\JsonLD
 
 #### Classes
