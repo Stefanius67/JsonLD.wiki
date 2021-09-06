@@ -1,5 +1,5 @@
  * [Home](./Home)
- * [Local Business Types](./Class-DocJsonLDLocalBusinessType)
+ * [Local Business Types](./Local-Business-Types)
  * [JsonLD Generator Reference](./Class--Reference)
    * [JsonLD](./Class-JsonLD)
    * [JsonLDArticle](./Class-JsonLDArticle)
