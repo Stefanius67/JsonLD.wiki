@@ -25,10 +25,11 @@ within a business, reviews for your business, and more.
  - openingHours
  - servesCuisine (recommended for 'FoodEstablishment' and subtypes of it)
  - logo
+ - image
 
 ### additional poroperties
 
-#### aggregateRating
+#### aggregateRating (NOT supported so far)
 The average rating of the local company, based on multiple ratings and
 reviews. Review the guidelines for review snippets and the list of required
 and recommended attributes for overall ratings.
@@ -44,10 +45,10 @@ in the following format:
 Example:
        gMart and gMart Pharmacy.
 
-#### menu-card URL
+#### menu-card URL (NOT supported so far)
 The fully qualified URL of the menu (for 'FoodEstablishment' and subtypes of it)
 
-#### review
+#### review (NOT supported so far)
 A review of the local company. Please refer to the guidelines for review
 snippets and the list of required and recommended properties for reviews.
 
@@ -85,7 +86,7 @@ snippets and the list of required and recommended properties for reviews.
 | [setLocation](#setlocation) |Set location for the object.|
 | [setLogo](#setlogo) |Set the logo of the organization.|
 | [setOpeningHours](#setopeninghours) |Short method to set opening hours.|
-| [setPriceRange](#setpricerange) |Used by 'LocalBusinesses' and all subtypes of it.|
+| [setPriceRange](#setpricerange) |The price range of the business, for example $$$.|
 | [setProperty](#setproperty) |Set the property to value of given type.|
 | [setServesCuisine](#setservescuisine) |Recommended for 'FoodEstablishment' and subtypes of it.|
 | [setURL](#seturl) |Set URL and id of the page.|
@@ -360,14 +361,15 @@ Don't use together with extended version addOpeningHours()!
 
 ---
 ### setPriceRange
-Used by 'LocalBusinesses' and all subtypes of it.
+The price range of the business, for example $$$.
 
 ```php
 public JsonLDLocalBusiness::setPriceRange(string $strPriceRange) : void
 
 ```
-If you look closely, plain text is ambiguous in this context...
-Not really found any good explanation, how to use this property - anyway, google
+Used by 'LocalBusinesses' and all subtypes of it. If you look closely, plain
+text is ambiguous in this context... <br/>
+Haven't really found any good explanation, how to use this property - anyway, google
 mark it as recomended for 'LocalBusinesses' - just set it to some value ('$', ...).
 
 **Parameters:**

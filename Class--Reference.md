@@ -7,7 +7,7 @@
 
 | Class | Description |
 |---    |---          |
-| [JsonLD](./Class-JsonLD) | Base class of the package, which provides all basic functions<br />for generating the valid JsonLD objects of different types.|
+| [JsonLD](./Class-JsonLD) | Base class of the package.|
 | [JsonLDArticle](./Class-JsonLDArticle) | Adding structured data to your news, blog or other info article page.|
 | [JsonLDEvent](./Class-JsonLDEvent) | Adding structured data to any of your event pages.|
 | [JsonLDLocalBusiness](./Class-JsonLDLocalBusiness) | Publish your local business structured data.|

@@ -3,10 +3,10 @@ Full name:     **\SKien\JsonLD\JsonLD**
 
 ---
 
-### Base class of the package, which provides all basic functions
-for generating the valid JsonLD objects of different types.
+### Base class of the package.
 
-
+The class provides all basic functions for generating valid JsonLD objects of
+different types.
 
 
 **See Also:**
@@ -23,13 +23,19 @@ for generating the valid JsonLD objects of different types.
 |<a name="local_business">`LOCAL_BUSINESS`|type: LocalBusiness or subtype|
 |<a name="article">`ARTICLE`|type: Article, NewsArticle,|
 |<a name="event">`EVENT`|type: Event|
+|<a name="validation_types">`VALIDATION_TYPES`|<b>constants for validation type</b>|
+|<a name="string">`STRING`|internal validation for string|
+|<a name="date">`DATE`|internal validation for date|
+|<a name="time">`TIME`|internal validation for time|
+|<a name="email">`EMAIL`|internal validation for e-mail|
+|<a name="url">`URL`|internal validation for url|
 
 
 
 ## Overview
 | Method | Description |
 |:---  |:---         |
-| [__construct](#__construct) |Instantciation of JsonLD object|
+| [__construct](#__construct) |Instanciation of JsonLD object.|
 | [addImage](#addimage) |Add an image.|
 | [buildAdress](#buildadress) |Build a postal adress object.|
 | [buildContactPoint](#buildcontactpoint) |Build a contact point object.|
@@ -46,7 +52,7 @@ for generating the valid JsonLD objects of different types.
 ## Methods
 
 ### __construct
-Instantciation of JsonLD object
+Instanciation of JsonLD object.
 
 ```php
 public JsonLD::__construct(int $iType, string $strType, bool $bIsChild = false)
