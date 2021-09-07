@@ -10,9 +10,12 @@ Here you can tell Google about your business hours, different departments
 within a business, reviews for your business, and more.
 
 ### required properties:
- - @id               [setURL](#seturl)
- - PostalAddress     [setAdress](#setadress)
- - name              [setInfo](#setinfo)
+ - @id
+   - [setURL()](#seturl)
+ - PostalAddress
+   - [setAdress()](#setadress)
+ - name
+   - [setInfo()](#setinfo)
  - telephone
 
 ### recommended properties:
@@ -170,7 +173,10 @@ Create a separate LocalBusiness object for each department you want to publish w
 parameter `$bIsChild` of the constructor set tt `true`.
 > <b>Important: </b><br/>
 > !!! The id for each department MUST be set manually and MUST differ
-from the id of the main (parent) object!
+from the id of the main (parent) object! <br/>
+> Additional guideline:<b/R>
+> Enter the business name with the department name in the following format: <br/>
+> <i>{store name} {department name} (i.e. 'MyCompany' and 'MyCompany Logistics'</i>.
 
 **Parameters:**
 
