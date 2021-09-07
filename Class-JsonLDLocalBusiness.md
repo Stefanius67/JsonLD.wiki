@@ -174,9 +174,9 @@ parameter `$bIsChild` of the constructor set tt `true`.
 > <b>Important: </b><br/>
 > !!! The id for each department MUST be set manually and MUST differ
 from the id of the main (parent) object! <br/>
-> Additional guideline:<b/R>
+> <b>Additional guideline: </b><br/>
 > Enter the business name with the department name in the following format: <br/>
-> <i>{store name} {department name} (i.e. 'MyCompany' and 'MyCompany Logistics'</i>.
+> <i><b>{store name} {department name} </b> (i.e. 'MyCompany' and 'MyCompany Logistics'</i>.
 
 **Parameters:**
 
