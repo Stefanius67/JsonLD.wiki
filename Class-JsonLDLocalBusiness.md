@@ -4,14 +4,15 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 
 ---
 
-### With Local Business structured data, you can tell Google about your
-business hours, different departments within a business, reviews for
-your business, and more.
+### Publish your local business structured data.
+
+Here you can tell Google about your business hours, different departments
+within a business, reviews for your business, and more.
 
 ### required properties:
- - @id               ({@link})
- - PostalAddress     ({@link})
- - name              ({@link})
+ - @id               [setURL](#seturl)
+ - PostalAddress     [setAdress](#setadress)
+ - name              [setInfo](#setinfo)
  - telephone
 
 ### recommended properties:
@@ -60,7 +61,7 @@ snippets and the list of required and recommended properties for reviews.
 | Method | Description |
 |:---  |:---         |
 | [__construct](#__construct) |Initializes a JsonLD object for local business.|
-| [addContact](#addcontact) |Add contact to the Object.|
+| [addContact](#addcontact) |Add a contact to the Object.|
 | [addContactLanguage](#addcontactlanguage) |Add language to contact.|
 | [addDepartment](#adddepartment) |Add department to the object.|
 | [addImage](#addimage) |Add an image.|
@@ -97,7 +98,7 @@ public JsonLDLocalBusiness::__construct(string $strType = 'Organization', bool $
 Current host is set as URL and internal @id. In most cases this setting
 should be correct. If different information is required, this setting
 can be changed using the setURL() method.
-> Valid values for 'strType' can be found in {@link}
+> Valid values for 'strType' can be found in [Local Business Types](./Local-Business-Types)
 
 **Parameters:**
 
@@ -111,13 +112,14 @@ can be changed using the setURL() method.
 
 ---
 ### addContact
-Add contact to the Object.
+Add a contact to the Object.
 
 ```php
 public JsonLDLocalBusiness::addContact(string $strType, string $strEMail = '', string $strPhone = '') : int
 
 ```
-
+The type must not contain any predefiend value, use it to describe the contact.
+(i.e. 'Information', 'Hotline', 'Customer Service', 'Administration', ...)
 
 **Parameters:**
 
@@ -141,15 +143,18 @@ Add language to contact.
 public JsonLDLocalBusiness::addContactLanguage(int $iContact, string $strLang) : void
 
 ```
-
+Multiple languages can be set for one contact.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `iContact` | **int**  |  |
+| `iContact` | **int**  | index of the contact (returned by addContact()) |
 | `strLang` | **string**  | language in IETF BCP 47 format |
 
+
+**See Also:**
+- [\SKien\JsonLD\JsonLDLocalBusiness::addLanguage()](Class-JsonLDLocalBusiness#addlanguage)
 
 [[go to top]](#jsonldlocalbusiness)
 
@@ -161,9 +166,11 @@ Add department to the object.
 public JsonLDLocalBusiness::addDepartment(\SKien\JsonLD\JsonLDLocalBusiness $oDepartment) : void
 
 ```
-Create for each department separate LocalBusiness object.
-!!! The id for the department MUST be set manually and MUST differ
-from the id of the main object!
+Create a separate LocalBusiness object for each department you want to publish with
+parameter `$bIsChild` of the constructor set tt `true`.
+> <b>Important: </b><br/>
+> !!! The id for each department MUST be set manually and MUST differ
+from the id of the main (parent) object!
 
 **Parameters:**
 
@@ -182,7 +189,7 @@ Add valid language.
 public JsonLDLocalBusiness::addLanguage(string $strLang) : void
 
 ```
-
+Multiple languages can be set for one business object.
 
 **Parameters:**
 
@@ -190,6 +197,13 @@ public JsonLDLocalBusiness::addLanguage(string $strLang) : void
 |-----------|------|-------------|
 | `strLang` | **string**  | language in IETF BCP 47 format |
 
+
+**See Also:**
+- <a target="_blank" href="https://www.w3.org/International/articles/language-tags/">https://www.w3.org/International/articles/language-tags/</a> 
+- <a target="_blank" href="https://www.w3.org/International/questions/qa-choosing-language-tags">https://www.w3.org/International/questions/qa-choosing-language-tags</a> 
+- <a target="_blank" href="https://tools.ietf.org/html/bcp47">https://tools.ietf.org/html/bcp47</a> 
+- <a target="_blank" href="https://schneegans.de/lv/">https://schneegans.de/lv/</a> 
+- <a target="_blank" href="https://www.npmjs.com/package/bcp47-validate">https://www.npmjs.com/package/bcp47-validate</a> 
 
 [[go to top]](#jsonldlocalbusiness)
 
@@ -203,13 +217,15 @@ public JsonLDLocalBusiness::addOpeningHours(int[] $aWeekdays, string $timeOpens,
 ```
 Multiple definitions may be set.
 i.e.:
+<code>
 Mo-Fr         8:00...12:00
 Mo,Tu,Fr     13:00...17:30
 
 addOpeningHours([1,1,1,1,1,0,0],  '8:00', '12:00');
 addOpeningHours([1,1,0,0,1,0,0], '13:00', '17:30');
+</code>
 
-Don't use together with short version setOpeningHours()!
+Don't use together with short version `setOpeningHours()`!
 
 **Parameters:**
 
