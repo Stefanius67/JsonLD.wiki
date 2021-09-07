@@ -255,7 +255,7 @@ Logos and images are defiend as ImageObject.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strURL` | **string**  |  |
+| `strURL` | **string**  | URL to a valid image (PNG, GIF, JPG) |
 
 **Return Type:** *string[]*
 

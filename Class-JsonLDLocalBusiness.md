@@ -24,6 +24,7 @@ within a business, reviews for your business, and more.
  - priceRange
  - openingHours
  - servesCuisine (recommended for 'FoodEstablishment' and subtypes of it)
+ - logo
 
 ### additional poroperties
 
@@ -221,17 +222,16 @@ Extended method to set opening hours.
 public JsonLDLocalBusiness::addOpeningHours(int[] $aWeekdays, string $timeOpens, string $timeCloses) : int
 
 ```
+<b>!! Don't use together with short version `setOpeningHours()`! </b>
 Multiple definitions may be set. <br/>
-i.e.: <br/>
-<pre><code>
-Mo-Fr         8:00...12:00
+e.g.: <br/>
+<pre><code>Mo-Fr         8:00...12:00
 Mo,Tu,Fr     13:00...17:30
 
 addOpeningHours([1,1,1,1,1,0,0],  '8:00', '12:00');
 addOpeningHours([1,1,0,0,1,0,0], '13:00', '17:30');
 </code></pre>
 <br/>
-<b>!! Don't use together with short version `setOpeningHours()`! </b>
 
 **Parameters:**
 
@@ -330,7 +330,7 @@ public JsonLDLocalBusiness::setLogo(string $strLogoURL) : void
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strLogoURL` | **string**  |  |
+| `strLogoURL` | **string**  | URL to a valid image (PNG, GIF, JPG) |
 
 
 [[go to top]](#jsonldlocalbusiness)
@@ -507,7 +507,7 @@ Logos and images are defiend as ImageObject.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strURL` | **string**  |  |
+| `strURL` | **string**  | URL to a valid image (PNG, GIF, JPG) |
 
 **Return Type:** *string[]*
 
