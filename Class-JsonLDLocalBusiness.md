@@ -225,8 +225,11 @@ public JsonLDLocalBusiness::addOpeningHours(int[] $aWeekdays, string $timeOpens,
 <b>!! Don't use together with short version `setOpeningHours()`! </b>
 Multiple definitions may be set. <br/>
 e.g.: <br/>
-<pre><code>Mo-Fr         8:00...12:00
-Mo,Tu,Fr     13:00...17:30
+<pre><code>Mo     8:00...12:00, 13:00...17:30
+Tu     8:00...12:00, 13:00...17:30
+We     8:00...12:00
+Th     8:00...12:00
+Fr     8:00...12:00, 13:00...17:30
 
 addOpeningHours([1,1,1,1,1,0,0],  '8:00', '12:00');
 addOpeningHours([1,1,0,0,1,0,0], '13:00', '17:30');
