@@ -20,15 +20,16 @@ different types.
 
 | Constant  | Description |
 |:---       |:---  |
+|**constants for JsonLD type**||
 |<a name="local_business">`LOCAL_BUSINESS`|type: LocalBusiness or subtype|
 |<a name="article">`ARTICLE`|type: Article, NewsArticle,|
 |<a name="event">`EVENT`|type: Event|
-|<a name="validation_types">`VALIDATION_TYPES`|<b>constants for validation type</b>|
-|<a name="string">`STRING`|internal validation for string|
-|<a name="date">`DATE`|internal validation for date|
-|<a name="time">`TIME`|internal validation for time|
-|<a name="email">`EMAIL`|internal validation for e-mail|
-|<a name="url">`URL`|internal validation for url|
+|**constants for validation**||
+|<a name="string">`STRING`|validation for string|
+|<a name="date">`DATE`|validation for date|
+|<a name="time">`TIME`|validation for time|
+|<a name="email">`EMAIL`|validation for e-mail|
+|<a name="url">`URL`|validation for url|
 
 
 
