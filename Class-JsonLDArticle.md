@@ -49,10 +49,6 @@ article is the main topic of the article page.
 |:---  |:---         |
 | [__construct](#__construct) |Initializes a JsonLD object for article.|
 | [addImage](#addimage) |Add an image.|
-| [buildAdress](#buildadress) |Build a postal adress object.|
-| [buildContactPoint](#buildcontactpoint) |Build a contact point object.|
-| [buildImageObject](#buildimageobject) |Build ImageObject property.|
-| [buildLocation](#buildlocation) |Build a location object.|
 | [getHTMLHeadTag](#gethtmlheadtag) |Get complete tag for the HTML head.|
 | [getJson](#getjson) |Get the resulting json object.|
 | [getObject](#getobject) |Get the array object.|
@@ -187,104 +183,6 @@ Pixel size (width/height) is detected from image file.
 |-----------|------|-------------|
 | `strImageURL` | **string**  |  |
 
-
-[[go to top]](#jsonldarticle)
-
----
-### buildAdress
-Build a postal adress object.
-
-```php
-public JsonLD::buildAdress(string $strStreet, string $strPostcode, string $strCity, string $strRegion = '', string $strCountry = '') : string[]
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `strStreet` | **string**  |  |
-| `strPostcode` | **string**  |  |
-| `strCity` | **string**  |  |
-| `strRegion` | **string**  |  |
-| `strCountry` | **string**  |  |
-
-**Return Type:** *string[]*
-
-array containing the property
-
-[[go to top]](#jsonldarticle)
-
----
-### buildContactPoint
-Build a contact point object.
-
-```php
-public JsonLD::buildContactPoint(string $strType, string $strEMail, string $strPhone) : string[]
-
-```
-The type must not contain any predefiend value, it is to describe the contact.
-(i.e. 'Information', 'Hotline', 'Customer Service', 'Administration'...)
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `strType` | **string**  |  |
-| `strEMail` | **string**  |  |
-| `strPhone` | **string**  |  |
-
-**Return Type:** *string[]*
-
-array containing the property or null if invalid URL
-
-[[go to top]](#jsonldarticle)
-
----
-### buildImageObject
-Build ImageObject property.
-
-```php
-public JsonLD::buildImageObject(string $strURL) : string[]
-
-```
-Logos and images are defiend as ImageObject.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `strURL` | **string**  | URL to a valid image (PNG, GIF, JPG) |
-
-**Return Type:** *string[]*
-
-array containing the property or null if invalid URL
-
-[[go to top]](#jsonldarticle)
-
----
-### buildLocation
-Build a location object.
-
-```php
-public JsonLD::buildLocation(string $strName, string|float $latitude, string|float $longitude, string $strMap) : array
-
-```
-
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `strName` | **string**  | Name for the location |
-| `latitude` | **string &#124; float**  |  |
-| `longitude` | **string &#124; float**  |  |
-| `strMap` | **string**  | URL to map show the location |
-
-**Return Type:** *array*
-
-array containing the property or null if invalid URL
 
 [[go to top]](#jsonldarticle)
 
