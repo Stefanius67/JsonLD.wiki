@@ -6,34 +6,25 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 
 ### Adding structured data to your news, blog or other info article page.
 
-### required properties:
-#### author
-Person or Organization
+### properties:
 
-#### datePublished
-Date and time the article was first published. The information is given in
-ISO 8601 format. The date may not change later. It is recommended to
-include the hour in the time stamp in addition to the day. The dateModified
-value must be after the datePublished value.
+| Name             | Description                                   | Necessity  |
+|------------------|-----------------------------------------------|------------|
+| author           | Person or Organization                        | required   |
+| datePublished    | Date and time the article was first published | required   |
+| headline         | The headline of the article                   | required   |
+| image            | An image representing the page                | required   |
+| publisher        | Publisher of the article (organization)       | required   |
+| dateModified     | Date and time the article was last modified   | recomended |
+| mainEntityOfPage | The canonical URL of the article page         | recomended |
 
-#### headline
-The headline of the article. Headlines cannot be longer than 110 characters.
 
-#### image
-#### publisher
-(Type: Organization) Publisher of the article.
- - publisher.name
- - publisher.logo
- - publisher.logo.url
-
-### recomended properties:
-#### dateModified
-Date and time the article was last modified. The information is given in
-ISO 8601 format. The dateModified must be after the datePublished value.
-
-#### mainEntityOfPage
-The canonical URL of the article page. Specify this property if the
-article is the main topic of the article page.
+### Notes:
+- Headlines cannot be longer than 110 characters. Longer values will be internally truncated
+  with ellipsis (...) by the class
+- The datePublished may not be changed later (sett dateModified instead). It is recommended to
+  include the hour in the time stamp in addition to the day.
+- The dateModified value must be after the datePublished value.
 
 
 **See Also:**
