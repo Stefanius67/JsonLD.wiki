@@ -54,12 +54,11 @@ article is the main topic of the article page.
 | [getObject](#getobject) |Get the array object.|
 | [setAuthor](#setauthor) |Set the authors name|
 | [setDescription](#setdescription) |Set description text.|
-| [setInfo](#setinfo) |Set infos to the article obn this page.|
+| [setInfo](#setinfo) |Set infos to the article on this page.|
 | [setLocation](#setlocation) |Set location for the object.|
-| [setLogo](#setlogo) |Set the logo of the organization.|
+| [setLogo](#setlogo) |Set the logo of the publisher.|
 | [setProperty](#setproperty) |Set the property to value of given type.|
 | [setPublisher](#setpublisher) |Set the publisher of the article.|
-| [strTruncateEllipsis](#strtruncateellipsis) |Truncate string to max length and add 'ellipsis' (...) at the end.|
 
 ## Methods
 
@@ -69,14 +68,13 @@ Initializes a JsonLD object for article.
 ```php
 public JsonLDArticle::__construct(string $strType = 'NewsArticle')
 ```
-Set the main entity of the page to
-WebPage with @id = $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']
+The main entity of the page is set to the webPage with
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `strType` | **string**  |  |
+| `strType` | **string**  | possible values 'Article', 'NewsArticle' or 'BlogPosting' |
 
 
 [[go to top]](#jsonldarticle)
@@ -102,7 +100,7 @@ public JsonLDArticle::setAuthor(string $strAuthor) : void
 
 ---
 ### setInfo
-Set infos to the article obn this page.
+Set infos to the article on this page.
 
 ```php
 public JsonLDArticle::setInfo(string $strHeadline, string $strDescription, mixed $published, mixed $modified = null) : void
@@ -124,7 +122,7 @@ Headlines cannot be longer than 110 characters. Longer text will be truncated wi
 
 ---
 ### setLogo
-Set the logo of the organization.
+Set the logo of the publisher.
 
 ```php
 public JsonLDArticle::setLogo(string $strLogoURL) : void
@@ -305,33 +303,6 @@ public JsonLD::setProperty(string $strName, string $strValue, int $iType = self:
 | `strName` | **string**  |  |
 | `strValue` | **string**  |  |
 | `iType` | **int**  |  |
-
-
-[[go to top]](#jsonldarticle)
-
----
-### strTruncateEllipsis
-Truncate string to max length and add 'ellipsis' (...) at the end.
-
-```php
-public static JsonLD::strTruncateEllipsis(string $strText, int $iMaxLen, bool $bHardBreak = false) : string
-
-```
-Truncation can be made 'hard' or 'soft' (default). Hard break menas, the text is
-cut off at $iMaxLen-3 characters and '...' appended. In the case of
-a soft break, the text is cut off after the last word that fits within
-the maximum length and the '...' is added.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `strText` | **string**  |  |
-| `iMaxLen` | **int**  |  |
-| `bHardBreak` | **bool**  |  |
-
-**Return Type:** *string*
-
 
 
 [[go to top]](#jsonldarticle)

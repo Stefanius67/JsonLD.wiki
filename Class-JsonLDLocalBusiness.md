@@ -86,7 +86,6 @@ snippets and the list of required and recommended properties for reviews.
 | [setProperty](#setproperty) |Set the property to value of given type.|
 | [setServesCuisine](#setservescuisine) |Recommended for 'FoodEstablishment' and subtypes of it.|
 | [setURL](#seturl) |Set URL and id of the page.|
-| [strTruncateEllipsis](#strtruncateellipsis) |Truncate string to max length and add 'ellipsis' (...) at the end.|
 
 ## Methods
 
@@ -562,33 +561,6 @@ public JsonLD::setProperty(string $strName, string $strValue, int $iType = self:
 | `strName` | **string**  |  |
 | `strValue` | **string**  |  |
 | `iType` | **int**  |  |
-
-
-[[go to top]](#jsonldlocalbusiness)
-
----
-### strTruncateEllipsis
-Truncate string to max length and add 'ellipsis' (...) at the end.
-
-```php
-public static JsonLD::strTruncateEllipsis(string $strText, int $iMaxLen, bool $bHardBreak = false) : string
-
-```
-Truncation can be made 'hard' or 'soft' (default). Hard break menas, the text is
-cut off at $iMaxLen-3 characters and '...' appended. In the case of
-a soft break, the text is cut off after the last word that fits within
-the maximum length and the '...' is added.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `strText` | **string**  |  |
-| `iMaxLen` | **int**  |  |
-| `bHardBreak` | **bool**  |  |
-
-**Return Type:** *string*
-
 
 
 [[go to top]](#jsonldlocalbusiness)
