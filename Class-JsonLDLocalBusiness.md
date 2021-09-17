@@ -76,7 +76,7 @@ snippets and the list of required and recommended properties for reviews.
 | [getHTMLHeadTag](#gethtmlheadtag) |Get complete tag for the HTML head.|
 | [getJson](#getjson) |Get the resulting json object.|
 | [getObject](#getobject) |Get the array object.|
-| [setAdress](#setadress) |Set postal adress of the business.|
+| [setAddress](#setaddress) |Set postal adress of the business.|
 | [setDescription](#setdescription) |Set description text.|
 | [setInfo](#setinfo) |Set base informations about the organisation.|
 | [setLocation](#setlocation) |Set location for the object.|
@@ -271,11 +271,11 @@ E.g. the URL of the organizations social media page(s)
 [[go to top]](#jsonldlocalbusiness)
 
 ---
-### setAdress
+### setAddress
 Set postal adress of the business.
 
 ```php
-public JsonLDLocalBusiness::setAdress(string $strStreet, string $strPostcode, string $strCity, string $strRegion = '', string $strCountry = '') : void
+public JsonLDLocalBusiness::setAddress(string $strStreet, string $strPostcode, string $strCity, string $strRegion = '', string $strCountry = '') : void
 
 ```
 Here it makes sense to enter as many properties as possible. The more you
@@ -549,7 +549,7 @@ public JsonLD::setLocation(string $strName, string|float $latitude, string|float
 Set the property to value of given type.
 
 ```php
-public JsonLD::setProperty(string $strName, string $strValue, int $iType = self::STRING) : void
+public JsonLD::setProperty(string $strName, mixed $value, int $iType = self::STRING) : void
 
 ```
 
@@ -559,7 +559,7 @@ public JsonLD::setProperty(string $strName, string $strValue, int $iType = self:
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string**  |  |
-| `strValue` | **string**  |  |
+| `value` | **mixed**  |  |
 | `iType` | **int**  |  |
 
 

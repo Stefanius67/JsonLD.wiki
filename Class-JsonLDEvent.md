@@ -72,7 +72,7 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 | [getHTMLHeadTag](#gethtmlheadtag) |Get complete tag for the HTML head.|
 | [getJson](#getjson) |Get the resulting json object.|
 | [getObject](#getobject) |Get the array object.|
-| [setAdress](#setadress) |* Set postal adress of the business.|
+| [setAddress](#setaddress) |* Set postal adress of the business.|
 | [setDescription](#setdescription) |Set description text.|
 | [setInfo](#setinfo) |Set the main infos for the event.|
 | [setLocation](#setlocation) |Set location for the object.|
@@ -147,11 +147,11 @@ Valid values for $strType are one of
 [[go to top]](#jsonldevent)
 
 ---
-### setAdress
+### setAddress
 * Set postal adress of the business.
 
 ```php
-public JsonLDEvent::setAdress(string $strStreet, string $strPostcode, string $strCity, string $strRegion = '', string $strCountry = '') : void
+public JsonLDEvent::setAddress(string $strStreet, string $strPostcode, string $strCity, string $strRegion = '', string $strCountry = '') : void
 
 ```
 Here it makes sense to enter as many properties as possible. The more you
@@ -402,7 +402,7 @@ public JsonLD::setLocation(string $strName, string|float $latitude, string|float
 Set the property to value of given type.
 
 ```php
-public JsonLD::setProperty(string $strName, string $strValue, int $iType = self::STRING) : void
+public JsonLD::setProperty(string $strName, mixed $value, int $iType = self::STRING) : void
 
 ```
 
@@ -412,7 +412,7 @@ public JsonLD::setProperty(string $strName, string $strValue, int $iType = self:
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string**  |  |
-| `strValue` | **string**  |  |
+| `value` | **mixed**  |  |
 | `iType` | **int**  |  |
 
 

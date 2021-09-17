@@ -6,7 +6,7 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 
 ### Adding structured data to your news, blog or other info article page.
 
-### properties:
+#### Properties:
 
 | Name             | Description                                   | Necessity  |
 |------------------|-----------------------------------------------|------------|
@@ -19,9 +19,9 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 | mainEntityOfPage | The canonical URL of the article page         | recomended |
 
 
-### Notes:
-- Headlines cannot be longer than 110 characters. Longer values will be internally truncated
-  with ellipsis (...) by the class
+#### Notes:
+- Headlines MUST not be longer than 110 characters. The class truncates longer values
+  with ellipsis (...)
 - The datePublished may not be changed later (sett dateModified instead). It is recommended to
   include the hour in the time stamp in addition to the day.
 - The dateModified value must be after the datePublished value.
@@ -282,7 +282,7 @@ public JsonLD::setLocation(string $strName, string|float $latitude, string|float
 Set the property to value of given type.
 
 ```php
-public JsonLD::setProperty(string $strName, string $strValue, int $iType = self::STRING) : void
+public JsonLD::setProperty(string $strName, mixed $value, int $iType = self::STRING) : void
 
 ```
 
@@ -292,7 +292,7 @@ public JsonLD::setProperty(string $strName, string $strValue, int $iType = self:
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string**  |  |
-| `strValue` | **string**  |  |
+| `value` | **mixed**  |  |
 | `iType` | **int**  |  |
 
 

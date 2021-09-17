@@ -30,6 +30,7 @@ different types.
 |<a name="time">`TIME`|validation for time|
 |<a name="email">`EMAIL`|validation for e-mail|
 |<a name="url">`URL`|validation for url|
+|<a name="long_lat">`LONG_LAT`|validation for longitude or latitude|
 
 
 
@@ -193,7 +194,7 @@ public JsonLD::setLocation(string $strName, string|float $latitude, string|float
 Set the property to value of given type.
 
 ```php
-public JsonLD::setProperty(string $strName, string $strValue, int $iType = self::STRING) : void
+public JsonLD::setProperty(string $strName, mixed $value, int $iType = self::STRING) : void
 
 ```
 
@@ -203,7 +204,7 @@ public JsonLD::setProperty(string $strName, string $strValue, int $iType = self:
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `strName` | **string**  |  |
-| `strValue` | **string**  |  |
+| `value` | **mixed**  |  |
 | `iType` | **int**  |  |
 
 
