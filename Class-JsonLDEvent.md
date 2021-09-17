@@ -232,6 +232,7 @@ Valid values are one of
 - self::EVENT_MOVED_ONLINE
 - self::EVENT_POSTPONED
 - self::EVENT_RESCHEDULED
+
 If the event has been canceled or postponed, don't remove or change other
 properties (for example, don't remove startDate or location) instead, keep all
 values as the same as they were before the cancelation, and only update the
