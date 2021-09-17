@@ -48,15 +48,18 @@ Parent class:    **[\SKien\JsonLD\JsonLD](./Class-JsonLD)**
 
 | Constant  | Description |
 |:---       |:---  |
+|**constants for Event status**||
 |<a name="event_scheduled">`EVENT_SCHEDULED`|The event is scheduled (default value for the status)|
 |<a name="event_cancelled">`EVENT_CANCELLED`|The event is cancelled|
 |<a name="event_moved_online">`EVENT_MOVED_ONLINE`|The event moved to online event|
 |<a name="event_postponed">`EVENT_POSTPONED`|The event is postponed|
 |<a name="event_rescheduled">`EVENT_RESCHEDULED`|The event is re-scheduled|
+|**constants for availability**||
 |<a name="available_in_stock">`AVAILABLE_IN_STOCK`|Tickets available in stock|
 |<a name="available_sold_out">`AVAILABLE_SOLD_OUT`|No more tickets of this categorie available|
 |<a name="available_pre_order">`AVAILABLE_PRE_ORDER`|Tickets can be pre ordered|
-|<a name="organization">`ORGANIZATION`|Event is performed/organized by person(s)|
+|**constants for performer/organizer**||
+|<a name="organization">`ORGANIZATION`|Event is performed/organized by organization|
 |<a name="group">`GROUP`|Event is performed/organized by group|
 |<a name="person">`PERSON`|Event is performed/organized by person(s)|
 
